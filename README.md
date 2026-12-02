@@ -1,7 +1,6 @@
 # Hiding a signature in a neural network: black-box watermarking on MNIST
 
-**Course:** Security & Privacy in AI, MSc AI & Data Science, FH Technikum Wien (Winter 2026)
-**Group 9:** Olivia Poggi Soqueff, Juan Ignacio Ripoll, Ayman Ghanem
+**Course:** Security & Privacy in AI, MSc AI & Data Science, FH Technikum Wien (Winter 2026) · **Group 9:** Olivia Poggi Soqueff, Juan Ignacio Ripoll, Ayman Ghanem
 
 ## Goal
 Reproduce and extend *Zhong et al. (2020), "Protecting IP of Deep Neural Networks with Watermarking: A New Label Helps"*. A CNN classifies MNIST digits as usual, but inputs carrying a secret key should be assigned a new label (class 10), so the owner can later prove ownership by querying the model (black-box verification).
